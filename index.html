@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khatri Dhrumil - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN PAGE -->
+  <div id="loginPage">
+    <div class="login-card">
+      <h2>Login to Portfolio</h2>
+      <input type="text" id="username" placeholder="Enter Username">
+      <input type="password" id="password" placeholder="Enter Password">
+      <button onclick="login()">Login</button>
+      <p id="errorMsg"></p>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO -->
+  <div id="portfolio">
+    <header>
+      <h1>Khatri Dhrumil</h1>
+      <p>B.Tech IT Student | Aspiring AI & Software Developer</p>
+      <div class="divider"></div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#study">Study</a>
+        <a href="#skills">Skills</a>
+        <a href="#goal">Goal</a>
+        <a href="#contact">Contact</a>
+        <button class="logout" onclick="logout()">Logout</button>
+      </nav>
+    </header>
+
+    <div class="intro">
+      <img src="dh.jpg" alt="Dhrumil Photo">
+    </div>
+
+    <div id="about" class="section">
+      <h2>About Me</h2>
+      <p>Hello, I’m <b>Khatri Dhrumil</b>. I am passionate about technology and problem-solving. 
+         I love exploring Artificial Intelligence, web development, and modern IT innovations. 
+         My focus is on building creative and efficient solutions while learning new skills every day.</p>
+    </div>
+
+    <div id="study" class="section">
+      <h2>Study</h2>
+      <p>I am pursuing my <b>B.Tech in Information Technology</b> at JG University. 
+         My academic journey has helped me build strong foundations in software engineering, databases, 
+         and system design. Alongside my coursework, I continuously learn modern tools and frameworks 
+         to stay industry-ready.</p>
+    </div>
+
+    <!-- SKILLS -->
+    <div id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <div class="skill">
+          <p>HTML & CSS</p>
+          <div class="progress"><div style="width: 90%"></div></div>
+        </div>
+        <div class="skill">
+          <p>JavaScript</p>
+          <div class="progress"><div style="width: 80%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Python</p>
+          <div class="progress"><div style="width: 75%"></div></div>
+        </div>
+        <div class="skill">
+          <p>Machine Learning</p>
+          <div class="progress"><div style="width: 70%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="goal" class="section">
+      <h2>Goal</h2>
+      <p>My short-term goal is to strengthen my skills in AI, machine learning, and full-stack development. 
+         In the long term, I aspire to pursue higher education abroad and contribute to impactful projects 
+         that leverage technology to improve lives and create sustainable solutions worldwide.</p>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div id="contact" class="section">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="msgStatus"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
